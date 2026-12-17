@@ -1129,6 +1129,10 @@ namespace Vimera {
                 }
             }
             if (keyData == Keys.Up || keyData == Keys.Down || keyData == Keys.Left || keyData == Keys.Right){
+                // Let text inputs handle caret movement instead of changing pages.
+                if (Get_focused_control() is TextBoxBase){
+                    return base.ProcessCmdKey(ref msg, keyData);
+                }
                 int currentIndex = MainContent.SelectedIndex;
                 int totalTabs = MainContent.TabCount;
                 if (keyData == Keys.Down || keyData == Keys.Right){
