@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/893e7f47-5529-49b7-9b56-0451912eb4d3" width="900" alt="Vimera's Windows interface for file and text checksums">
+  <img width="1010" height="633" alt="Vimera UI" src="https://github.com/user-attachments/assets/7cb7082e-c1b2-471f-af18-7ed787d3ed94" />
 </p>
 
 ## Explore Vimera
